@@ -1,0 +1,538 @@
+[
+    {
+        "relation": "包含",
+        "from": 1,
+        "to": 4,
+        "id": 0,
+        "fromNodeName": "开裂",
+        "toNodeName": "高风险"
+    },
+    {
+        "relation": "包含",
+        "from": 1,
+        "to": 5,
+        "id": 1,
+        "fromNodeName": "开裂",
+        "toNodeName": "中风险"
+    },
+    {
+        "relation": "包含",
+        "from": 1,
+        "to": 6,
+        "id": 2,
+        "fromNodeName": "开裂",
+        "toNodeName": "低风险"
+    },
+    {
+        "relation": "包含",
+        "from": 2,
+        "to": 4,
+        "id": 3,
+        "fromNodeName": "空鼓",
+        "toNodeName": "高风险"
+    },
+    {
+        "relation": "包含",
+        "from": 2,
+        "to": 5,
+        "id": 4,
+        "fromNodeName": "空鼓",
+        "toNodeName": "中风险"
+    },
+    {
+        "relation": "包含",
+        "from": 2,
+        "to": 6,
+        "id": 5,
+        "fromNodeName": "空鼓",
+        "toNodeName": "低风险"
+    },
+    {
+        "relation": "包含",
+        "from": 3,
+        "to": 4,
+        "id": 6,
+        "fromNodeName": "剥落",
+        "toNodeName": "高风险"
+    },
+    {
+        "relation": "包含",
+        "from": 3,
+        "to": 5,
+        "id": 7,
+        "fromNodeName": "剥落",
+        "toNodeName": "中风险"
+    },
+    {
+        "relation": "包含",
+        "from": 3,
+        "to": 6,
+        "id": 8,
+        "fromNodeName": "剥落",
+        "toNodeName": "低风险"
+    },
+    {
+        "relation": "关联规则",
+        "from": 4,
+        "to": 7,
+        "id": 9,
+        "fromNodeName": "高风险",
+        "toNodeName": "保险定价规则"
+    },
+    {
+        "relation": "关联话术",
+        "from": 4,
+        "to": 8,
+        "id": 10,
+        "fromNodeName": "高风险",
+        "toNodeName": "保险营销话术"
+    },
+    {
+        "relation": "关联规则",
+        "from": 5,
+        "to": 7,
+        "id": 11,
+        "fromNodeName": "中风险",
+        "toNodeName": "保险定价规则"
+    },
+    {
+        "relation": "关联话术",
+        "from": 5,
+        "to": 8,
+        "id": 12,
+        "fromNodeName": "中风险",
+        "toNodeName": "保险营销话术"
+    },
+    {
+        "relation": "关联规则",
+        "from": 6,
+        "to": 7,
+        "id": 13,
+        "fromNodeName": "低风险",
+        "toNodeName": "保险定价规则"
+    },
+    {
+        "relation": "关联话术",
+        "from": 6,
+        "to": 8,
+        "id": 14,
+        "fromNodeName": "低风险",
+        "toNodeName": "保险营销话术"
+    },
+    {
+        "relation": "包含子项",
+        "from": 7,
+        "to": 9,
+        "id": 15,
+        "fromNodeName": "保险定价规则",
+        "toNodeName": "风险定级：A类"
+    },
+    {
+        "relation": "包含子项",
+        "from": 7,
+        "to": 10,
+        "id": 16,
+        "fromNodeName": "保险定价规则",
+        "toNodeName": "基础保费：10000元"
+    },
+    {
+        "relation": "包含子项",
+        "from": 7,
+        "to": 11,
+        "id": 17,
+        "fromNodeName": "保险定价规则",
+        "toNodeName": "保费上浮：30%-50%"
+    },
+    {
+        "relation": "包含子项",
+        "from": 7,
+        "to": 12,
+        "id": 18,
+        "fromNodeName": "保险定价规则",
+        "toNodeName": "投保方式：修缮后投保"
+    },
+    {
+        "relation": "包含子项",
+        "from": 7,
+        "to": 17,
+        "id": 19,
+        "fromNodeName": "保险定价规则",
+        "toNodeName": "风险定级：B类"
+    },
+    {
+        "relation": "包含子项",
+        "from": 7,
+        "to": 18,
+        "id": 20,
+        "fromNodeName": "保险定价规则",
+        "toNodeName": "基础保费：8000元"
+    },
+    {
+        "relation": "包含子项",
+        "from": 7,
+        "to": 19,
+        "id": 21,
+        "fromNodeName": "保险定价规则",
+        "toNodeName": "保费上浮：10%-30%"
+    },
+    {
+        "relation": "包含子项",
+        "from": 7,
+        "to": 20,
+        "id": 22,
+        "fromNodeName": "保险定价规则",
+        "toNodeName": "投保方式：可直接投保"
+    },
+    {
+        "relation": "包含子项",
+        "from": 7,
+        "to": 25,
+        "id": 23,
+        "fromNodeName": "保险定价规则",
+        "toNodeName": "风险定级：D/E类"
+    },
+    {
+        "relation": "包含子项",
+        "from": 7,
+        "to": 26,
+        "id": 24,
+        "fromNodeName": "保险定价规则",
+        "toNodeName": "基础保费：标准保费"
+    },
+    {
+        "relation": "包含子项",
+        "from": 7,
+        "to": 27,
+        "id": 25,
+        "fromNodeName": "保险定价规则",
+        "toNodeName": "保费上浮：无"
+    },
+    {
+        "relation": "包含子项",
+        "from": 7,
+        "to": 28,
+        "id": 26,
+        "fromNodeName": "保险定价规则",
+        "toNodeName": "投保方式：正常投保"
+    },
+    {
+        "relation": "包含子项",
+        "from": 7,
+        "to": 33,
+        "id": 27,
+        "fromNodeName": "保险定价规则",
+        "toNodeName": "风险定级：C类"
+    },
+    {
+        "relation": "包含子项",
+        "from": 7,
+        "to": 34,
+        "id": 28,
+        "fromNodeName": "保险定价规则",
+        "toNodeName": "基础保费：5000元"
+    },
+    {
+        "relation": "包含子项",
+        "from": 7,
+        "to": 35,
+        "id": 29,
+        "fromNodeName": "保险定价规则",
+        "toNodeName": "保费上浮：10%-30%"
+    },
+    {
+        "relation": "包含子项",
+        "from": 7,
+        "to": 36,
+        "id": 30,
+        "fromNodeName": "保险定价规则",
+        "toNodeName": "投保方式：可直接投保"
+    },
+    {
+        "relation": "包含子项",
+        "from": 8,
+        "to": 13,
+        "id": 31,
+        "fromNodeName": "保险营销话术",
+        "toNodeName": "立即用APP拍照上报"
+    },
+    {
+        "relation": "包含子项",
+        "from": 8,
+        "to": 14,
+        "id": 32,
+        "fromNodeName": "保险营销话术",
+        "toNodeName": "AI自动判定高风险并预警"
+    },
+    {
+        "relation": "包含子项",
+        "from": 8,
+        "to": 15,
+        "id": 33,
+        "fromNodeName": "保险营销话术",
+        "toNodeName": "建议小区统一投保兜底"
+    },
+    {
+        "relation": "包含子项",
+        "from": 8,
+        "to": 16,
+        "id": 34,
+        "fromNodeName": "保险营销话术",
+        "toNodeName": "保费低、保额高、无需个人承担"
+    },
+    {
+        "relation": "包含子项",
+        "from": 8,
+        "to": 21,
+        "id": 35,
+        "fromNodeName": "保险营销话术",
+        "toNodeName": "拍照上传APP快速定级"
+    },
+    {
+        "relation": "包含子项",
+        "from": 8,
+        "to": 22,
+        "id": 36,
+        "fromNodeName": "保险营销话术",
+        "toNodeName": "及时修复避免风险扩大"
+    },
+    {
+        "relation": "包含子项",
+        "from": 8,
+        "to": 23,
+        "id": 37,
+        "fromNodeName": "保险营销话术",
+        "toNodeName": "投保可覆盖维修费用"
+    },
+    {
+        "relation": "包含子项",
+        "from": 8,
+        "to": 24,
+        "id": 38,
+        "fromNodeName": "保险营销话术",
+        "toNodeName": "小区整体投保更划算"
+    },
+    {
+        "relation": "包含子项",
+        "from": 8,
+        "to": 29,
+        "id": 39,
+        "fromNodeName": "保险营销话术",
+        "toNodeName": "日常观察即可"
+    },
+    {
+        "relation": "包含子项",
+        "from": 8,
+        "to": 30,
+        "id": 40,
+        "fromNodeName": "保险营销话术",
+        "toNodeName": "APP可随时自查更安心"
+    },
+    {
+        "relation": "包含子项",
+        "from": 8,
+        "to": 31,
+        "id": 41,
+        "fromNodeName": "保险营销话术",
+        "toNodeName": "正常投保，标准收费"
+    },
+    {
+        "relation": "包含子项",
+        "from": 8,
+        "to": 32,
+        "id": 42,
+        "fromNodeName": "保险营销话术",
+        "toNodeName": "低成本守护居住安全"
+    },
+    {
+        "relation": "包含子项",
+        "from": 8,
+        "to": 37,
+        "id": 43,
+        "fromNodeName": "保险营销话术",
+        "toNodeName": "及时修复防止扩大"
+    },
+    {
+        "relation": "包含子项",
+        "from": 8,
+        "to": 38,
+        "id": 44,
+        "fromNodeName": "保险营销话术",
+        "toNodeName": "一键测算保费透明公开"
+    },
+    {
+        "relation": "包含子项",
+        "from": 8,
+        "to": 39,
+        "id": 45,
+        "fromNodeName": "保险营销话术",
+        "toNodeName": "物业可一键办理投保"
+    },
+    {
+        "relation": "包含子项",
+        "from": 8,
+        "to": 40,
+        "id": 46,
+        "fromNodeName": "保险营销话术",
+        "toNodeName": "事前预防远胜于事后赔偿"
+    },
+    {
+        "relation": "包含子项",
+        "from": 8,
+        "to": 41,
+        "id": 47,
+        "fromNodeName": "保险营销话术",
+        "toNodeName": "空鼓易坠落，立即上报"
+    },
+    {
+        "relation": "包含子项",
+        "from": 8,
+        "to": 42,
+        "id": 48,
+        "fromNodeName": "保险营销话术",
+        "toNodeName": "APP拍照AI自动识别"
+    },
+    {
+        "relation": "包含子项",
+        "from": 8,
+        "to": 43,
+        "id": 49,
+        "fromNodeName": "保险营销话术",
+        "toNodeName": "优先排险+保险双重保障"
+    },
+    {
+        "relation": "包含子项",
+        "from": 8,
+        "to": 44,
+        "id": 50,
+        "fromNodeName": "保险营销话术",
+        "toNodeName": "公共资金投保，个人不花钱"
+    },
+    {
+        "relation": "包含子项",
+        "from": 8,
+        "to": 45,
+        "id": 51,
+        "fromNodeName": "保险营销话术",
+        "toNodeName": "定期观察无需紧张"
+    },
+    {
+        "relation": "包含子项",
+        "from": 8,
+        "to": 46,
+        "id": 52,
+        "fromNodeName": "保险营销话术",
+        "toNodeName": "适老APP简单易操作"
+    },
+    {
+        "relation": "包含子项",
+        "from": 8,
+        "to": 47,
+        "id": 53,
+        "fromNodeName": "保险营销话术",
+        "toNodeName": "统一投保性价比更高"
+    },
+    {
+        "relation": "包含子项",
+        "from": 8,
+        "to": 48,
+        "id": 54,
+        "fromNodeName": "保险营销话术",
+        "toNodeName": "共建安全小区环境"
+    },
+    {
+        "relation": "包含子项",
+        "from": 8,
+        "to": 49,
+        "id": 55,
+        "fromNodeName": "保险营销话术",
+        "toNodeName": "存在高空坠落危险"
+    },
+    {
+        "relation": "包含子项",
+        "from": 8,
+        "to": 50,
+        "id": 56,
+        "fromNodeName": "保险营销话术",
+        "toNodeName": "立即APP上报并撤离避让"
+    },
+    {
+        "relation": "包含子项",
+        "from": 8,
+        "to": 51,
+        "id": 57,
+        "fromNodeName": "保险营销话术",
+        "toNodeName": "保险覆盖维修与赔付"
+    },
+    {
+        "relation": "包含子项",
+        "from": 8,
+        "to": 52,
+        "id": 58,
+        "fromNodeName": "保险营销话术",
+        "toNodeName": "小区统一投保更安全"
+    },
+    {
+        "relation": "包含子项",
+        "from": 8,
+        "to": 53,
+        "id": 59,
+        "fromNodeName": "保险营销话术",
+        "toNodeName": "拍照上传快速评估"
+    },
+    {
+        "relation": "包含子项",
+        "from": 8,
+        "to": 54,
+        "id": 60,
+        "fromNodeName": "保险营销话术",
+        "toNodeName": "及时处理避免伤人伤车"
+    },
+    {
+        "relation": "包含子项",
+        "from": 8,
+        "to": 55,
+        "id": 61,
+        "fromNodeName": "保险营销话术",
+        "toNodeName": "保费低、保障额度高"
+    },
+    {
+        "relation": "包含子项",
+        "from": 8,
+        "to": 56,
+        "id": 62,
+        "fromNodeName": "保险营销话术",
+        "toNodeName": "物业一键投保省心省力"
+    },
+    {
+        "relation": "包含子项",
+        "from": 8,
+        "to": 57,
+        "id": 63,
+        "fromNodeName": "保险营销话术",
+        "toNodeName": "轻微起皮无需担心"
+    },
+    {
+        "relation": "包含子项",
+        "from": 8,
+        "to": 58,
+        "id": 64,
+        "fromNodeName": "保险营销话术",
+        "toNodeName": "可随时用APP自查"
+    },
+    {
+        "relation": "包含子项",
+        "from": 8,
+        "to": 59,
+        "id": 65,
+        "fromNodeName": "保险营销话术",
+        "toNodeName": "正常投保，守护安心"
+    },
+    {
+        "relation": "包含子项",
+        "from": 8,
+        "to": 60,
+        "id": 66,
+        "fromNodeName": "保险营销话术",
+        "toNodeName": "积分上报可兑换适老服务"
+    }
+]
